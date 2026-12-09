@@ -1,0 +1,42 @@
+[
+  {
+    "FirstName": "Khalid",
+    "LastName": "Emad",
+    "Email": "afaf@gmail.com",
+    "Password": "123",
+    "DateOfBirth": "2026-12-22T00:00:00",
+    "Street": "fasdf",
+    "City": "fafasf",
+    "PhoneNumber": "0111111231"
+  },
+  {
+    "FirstName": "khalid",
+    "LastName": "emad",
+    "Email": "alo@gmail",
+    "Password": "123",
+    "DateOfBirth": "2026-12-09T00:00:00+02:00",
+    "Street": "faf",
+    "City": "fff",
+    "PhoneNumber": "01"
+  },
+  {
+    "FirstName": "Khalid",
+    "LastName": "emad",
+    "Email": "kha@gmail.com",
+    "Password": "123",
+    "DateOfBirth": "2026-12-09T00:00:00+02:00",
+    "Street": "sha",
+    "City": "benha",
+    "PhoneNumber": "0115125215"
+  },
+  {
+    "FirstName": "Abdelrahman",
+    "LastName": "Ahmed",
+    "Email": "Boda@gmail.com",
+    "Password": "123",
+    "DateOfBirth": "2026-12-09T00:00:00+02:00",
+    "Street": "Elbadr",
+    "City": "Elbadr city",
+    "PhoneNumber": "012341451"
+  }
+]
